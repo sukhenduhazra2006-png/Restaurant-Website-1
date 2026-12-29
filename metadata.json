@@ -1,0 +1,6 @@
+{
+  "name": "rosa — Bangkok Restaurant, Bar & Coffee Roastery",
+  "description": "Upscale rustic-luxury restaurant, bar, and coffee roastery in Bangkok celebrating slow craft, seasonal small plates, and warm hospitality since 2014.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
